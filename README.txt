@@ -2,7 +2,7 @@ SHISUI | PROJECT SPARKL
 TASK 3 – SUBTASK 4: ADD STRUCTURED EDUCATOR OBSERVATIONS
 
 Contents
-- SparkL_Task3_Subtask4_Educator_Observations.html: standalone working prototype (HTML/CSS/JavaScript embedded).
+- SparkL_Task3_Subtask4_Educator_Observations.html: standalone working prototype (HTML/CSS/JavaScript embedded)..
 - data/students.json: same four simulated students, UIDs, centres and academic-year structure carried forward from the earlier Task 3 package.
 
 Requirements implemented
